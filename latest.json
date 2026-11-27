@@ -1,5 +1,7 @@
 {
   "version": "0.1.1",
-  "url": "https://xlukradio.com/radio-edit-studio",
-  "notes": "Guide tab, themed tooltips and 14-day offline grace."
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.1/Radio.Edit.Studio.0.1.1-setup.exe",
+  "notes": "Guide tab, themed tooltips and 14-day offline grace.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.1/Radio.Edit.Studio.0.1.1-setup.exe",
+  "sha256": "60e8178ce188ceba00ce17446cf91a7625b1e10d846a079b66979c93901f2867"
 }
