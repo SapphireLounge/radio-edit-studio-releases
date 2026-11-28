@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.1/Radio.Edit.Studio.0.1.1-setup.exe",
-  "notes": "Guide tab, themed tooltips and 14-day offline grace.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.1/Radio.Edit.Studio.0.1.1-setup.exe",
-  "sha256": "60e8178ce188ceba00ce17446cf91a7625b1e10d846a079b66979c93901f2867"
+  "version": "0.1.2",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.2/Radio.Edit.Studio.0.1.2-setup.exe",
+  "notes": "Separation is nearly twice as fast on GPU machines, and updates now install in-app with one click.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.2/Radio.Edit.Studio.0.1.2-setup.exe",
+  "sha256": "1bff4d4405b181d78b5438b3ca50157652396befd6d0493749e68eeb171e5880"
 }
