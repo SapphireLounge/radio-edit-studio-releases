@@ -1,7 +1,7 @@
 {
-  "version": "0.1.5",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.5/Radio.Edit.Studio.0.1.5-setup.exe",
-  "notes": "A polish release: instant editor reveals, a refined home screen, ten recent tracks, and the little frictions removed — updating from 0.1.4 happens in-app, one click, for the first time.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.5/Radio.Edit.Studio.0.1.5-setup.exe",
-  "sha256": "be1874e3db694aa0c5608a7acecedd7ad427c0611be86ad3ea73d03ea4c7fc0e"
+  "version": "0.1.6",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.6/Radio.Edit.Studio.0.1.6-setup.exe",
+  "notes": "The app now warns before you spend minutes separating a low-quality file — star rating included — plus a steadier editor and source-quality guidance throughout.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.6/Radio.Edit.Studio.0.1.6-setup.exe",
+  "sha256": "1ab491e86288276a734dd84b53768b63fd14900774151aceb7af350a5cbbbf14"
 }
