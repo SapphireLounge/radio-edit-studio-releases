@@ -1,7 +1,7 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.4/Radio.Edit.Studio.0.1.4-setup.exe",
-  "notes": "One-click updates now complete the install — plus a quarter-smaller download and a simpler Settings page.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.4/Radio.Edit.Studio.0.1.4-setup.exe",
-  "sha256": "6a677b6e04b629165643160dee29671fd139ceea8ac33ac3591a34ec4014fd38"
+  "version": "0.1.5",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.5/Radio.Edit.Studio.0.1.5-setup.exe",
+  "notes": "A polish release: instant editor reveals, a refined home screen, ten recent tracks, and the little frictions removed — updating from 0.1.4 happens in-app, one click, for the first time.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.5/Radio.Edit.Studio.0.1.5-setup.exe",
+  "sha256": "be1874e3db694aa0c5608a7acecedd7ad427c0611be86ad3ea73d03ea4c7fc0e"
 }
