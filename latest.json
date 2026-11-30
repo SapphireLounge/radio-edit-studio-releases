@@ -1,7 +1,7 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.6/Radio.Edit.Studio.0.1.6-setup.exe",
-  "notes": "The app now warns before you spend minutes separating a low-quality file — star rating included — plus a steadier editor and source-quality guidance throughout.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.6/Radio.Edit.Studio.0.1.6-setup.exe",
-  "sha256": "1ab491e86288276a734dd84b53768b63fd14900774151aceb7af350a5cbbbf14"
+  "version": "0.1.7",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.7/Radio.Edit.Studio.0.1.7-setup.exe",
+  "notes": "Batch separation: drop a week's new music at once, check quality at a glance, and let the overnight queue separate everything \u2014 then edit each track instantly.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.7/Radio.Edit.Studio.0.1.7-setup.exe",
+  "sha256": "c69a0f061e0c82dd002e45d13d23bfed96df258b6d9411d2a1ca665e57df9bcb"
 }
