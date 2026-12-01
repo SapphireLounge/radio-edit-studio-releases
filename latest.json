@@ -1,7 +1,7 @@
 {
-  "version": "0.1.7",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.7/Radio.Edit.Studio.0.1.7-setup.exe",
-  "notes": "Batch separation: drop a week's new music at once, check quality at a glance, and let the overnight queue separate everything \u2014 then edit each track instantly.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.7/Radio.Edit.Studio.0.1.7-setup.exe",
-  "sha256": "c69a0f061e0c82dd002e45d13d23bfed96df258b6d9411d2a1ca665e57df9bcb"
+  "version": "0.1.8",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.8/Radio.Edit.Studio.0.1.8-setup.exe",
+  "notes": "Fetch: one click fills in track details and artwork \u2014 the official single or album art, or the artist's image \u2014 with feature credits for singles. You can also copy any image in your browser and paste it straight in as artwork.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.8/Radio.Edit.Studio.0.1.8-setup.exe",
+  "sha256": "2442b369c687ffffd6f70c5f8b3f622f6d241265b3adb7a7b4d0345f0c0dc3f8"
 }
