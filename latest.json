@@ -1,7 +1,7 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.8/Radio.Edit.Studio.0.1.8-setup.exe",
-  "notes": "Fetch: one click fills in track details and artwork \u2014 the official single or album art, or the artist's image \u2014 with feature credits for singles. You can also copy any image in your browser and paste it straight in as artwork.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v0.1.8/Radio.Edit.Studio.0.1.8-setup.exe",
-  "sha256": "2442b369c687ffffd6f70c5f8b3f622f6d241265b3adb7a7b4d0345f0c0dc3f8"
+  "version": "1.0.0",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.0.0/Radio.Edit.Studio.1.0.0-setup.exe",
+  "notes": "1.0: export-time artifact cleanup, original-file Recent Tracks previews, 50 predictive genre suggestions, and production UI polish.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.0.0/Radio.Edit.Studio.1.0.0-setup.exe",
+  "sha256": "c9453452a12b379d29dac555010a4412e00f5462619ca7456fa3414ac72c2a18"
 }
