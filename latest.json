@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.0.0/Radio.Edit.Studio.1.0.0-setup.exe",
-  "notes": "1.0: export-time artifact cleanup, original-file Recent Tracks previews with artwork thumbnails, the artwork crop/position editor, metadata editing during separation, 50 predictive genre suggestions, and a definitive production UI polish pass.",
+  "notes": "1.0: export-time artifact cleanup, original-file Recent Tracks previews with artwork thumbnails, the artwork crop/position editor, metadata editing during separation, 50 predictive genre suggestions, context-sensitive right-click menus with one-action screenshots, and a definitive production UI polish pass.",
   "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.0.0/Radio.Edit.Studio.1.0.0-setup.exe",
-  "sha256": "560700b78b09b7d9a72b528b0c2ad284c8cae65d26cbf462d586d527bdbf6e3a"
+  "sha256": "d4e22a3c2ffbf8a291583714adf1656982a134e3dbcde6440790ee0613f01f61"
 }
