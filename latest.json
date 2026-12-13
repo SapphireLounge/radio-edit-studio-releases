@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.1.0/Radio.Edit.Studio.1.1.0-setup.exe",
-  "notes": "1.1: cancellable exports, a built-in support path with pre-filled diagnostic emails, subscription management in Settings, one continuous separation progress bar, instant Artist - Title track identity on every overlay, a snappier interface throughout, and a full refinement pass.",
-  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.1.0/Radio.Edit.Studio.1.1.0-setup.exe",
-  "sha256": "92ef19dc2d6523276b2ce94ac71918016a62105b79c099c97a47dd55f549969f"
+  "version": "1.2.0",
+  "url": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.2.0/Radio.Edit.Studio_1.2.0_x64-setup.exe",
+  "notes": "1.2: Full Mix Mode makes R.E.S. a long-form radio production editor: open shows without separation, edit and join audio across resident tabs, use bass fades, master with LEVELING and MAXIMIZE VOLUME, and export hour-scale shows faster with truthful progress.",
+  "downloadUrl": "https://github.com/SapphireLounge/radio-edit-studio-releases/releases/download/v1.2.0/Radio.Edit.Studio_1.2.0_x64-setup.exe",
+  "sha256": "c2a403e2130dfabd355f3d8a353d3a39ffa4ec449ab2d8b9b1ec355cf7ecaa50"
 }
